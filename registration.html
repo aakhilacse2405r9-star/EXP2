@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="registrationform.css">
+</head>
+<body>
+
+<div class="box">
+<h2>Registration Form</h2>
+
+<form id="form">
+
+<label>First Name</label>
+<input type="text" id="fname" required>
+
+<label>Last Name</label>
+<input type="text" id="lname" required>
+
+<label>Father Name</label>
+<input type="text" id="father" required>
+
+<label>Mother Name</label>
+<input type="text" id="mother" required>
+
+<label>Date of Birth</label>
+<input type="date" id="dob" required>
+
+<label>Gender</label>
+<input type="radio" name="gender" value="Male">Male
+<input type="radio" name="gender" value="Female">Female
+
+<label>Phone Number</label>
+<input type="tel" id="phone" required>
+
+<label>Email</label>
+<input type="email" id="email" required>
+
+<h3>Educational Details</h3>
+
+<table>
+<tr>
+<th>Course</th>
+<th>Board</th>
+<th>Year</th>
+</tr>
+
+<tr>
+<td><input type="text" id="course"></td>
+<td><input type="text" id="board"></td>
+<td><input type="text" id="year"></td>
+</tr>
+
+<tr>
+<td><input type="text" id="course1"></td>
+<td><input type="text" id="board1"></td>
+<td><input type="text" id="year1"></td>
+</tr>
+
+<tr>
+<td><input type="text" id="course2"></td>
+<td><input type="text" id="board2"></td>
+<td><input type="text" id="year2"></td>
+</tr>
+
+</table>
+
+<br>
+
+<label>Photo</label>
+<input type="file" id="photo" accept="image/*">
+
+<label>Signature</label>
+<input type="file" id="sign" accept="image/*">
+
+<br><br>
+
+<button type="submit">Submit</button>
+
+<button type="reset">Reset</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script src="registrationform.js"></script>
+
+</body>
+</html>
